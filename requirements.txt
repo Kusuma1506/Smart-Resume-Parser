@@ -1,0 +1,7 @@
+streamlit
+spacy
+python-docx
+PyMuPDF
+python-dateutil
+pandas
+
